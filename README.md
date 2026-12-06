@@ -19,10 +19,10 @@ New papers, repositories and techniques appear every week. Saving them is easy; 
 
 Four focused research tracks have grown out of T1's incubation scope into their own labs:
 
-- **T1.1 · AI Code Security Lab** — sandboxed checks for vulnerabilities, hallucinated dependencies and budget abuse in AI-generated code ([showcase draft](https://github.com/Zeeekrom/ai-code-security-showcase)).
-- **T1.2 · P-Teardown** — modular disassembly of multi-agent systems into unit cards and failure-path maps ([showcase draft](https://github.com/Zeeekrom/p-teardown-showcase)).
-- **T1.3 · AR Glasses AI Reverse** — read-only BLE protocol mapping for personal AR glasses ([showcase draft](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
-- **T1.4 · Local Model Deployment** — reproducible inference benchmarks under an 8 GB VRAM / 32 GB RAM budget ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
+- **T1.1 · AI Code Security Lab** — preventing homogeneous AI code styles and project architectures from enabling batch exploits, paired with Anti-Profiling and sandbox checks ([showcase draft](https://github.com/Zeeekrom/ai-code-security-showcase)).
+- **T1.2 · P-Teardown** — cross-language system teardown across Python, TypeScript, C# and C++ building blocks, language properties and failure paths ([showcase draft](https://github.com/Zeeekrom/p-teardown-showcase)).
+- **T1.3 · AR Glasses AI Reverse** — mapping Bluetooth protocols on everyday AR glasses to DIY new features and custom tools ([showcase draft](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
+- **T1.4 · Local Model Deployment** — testing on an 8 GB VRAM laptop whether local LLMs genuinely help real work and daily life or are just hardware flexing ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
 
 ## Status
 
