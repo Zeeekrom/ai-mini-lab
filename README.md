@@ -15,12 +15,21 @@ New papers, repositories and techniques appear every week. Saving them is easy; 
 
 **Purpose:** find out cheaply whether something is useful or only looks good, and pass the useful parts to other projects. Each entry leaves a working example and a one-page record, failures included.
 
+## Incubated tracks
+
+Four focused research tracks have grown out of T1's incubation scope into their own labs:
+
+- **T1.1 · AI Code Security Lab** — sandboxed checks for vulnerabilities, hallucinated dependencies and budget abuse in AI-generated code ([showcase draft](https://github.com/Zeeekrom/ai-code-security-showcase)).
+- **T1.2 · P-Teardown** — modular disassembly of multi-agent systems into unit cards and failure-path maps ([showcase draft](https://github.com/Zeeekrom/p-teardown-showcase)).
+- **T1.3 · AR Glasses AI Reverse** — read-only BLE protocol mapping for personal AR glasses ([showcase draft](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
+- **T1.4 · Local Model Deployment** — reproducible inference benchmarks under an 8 GB VRAM / 32 GB RAM budget ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
+
 ## Status
 
-No entry has been finished yet. The first one will be added here with its code, how it was run, and the result. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
+Candidate shortlist curated; the first standalone mini-reproduction entry is being prepared and will be added here with its runnable code, run conditions and result. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
 If you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-Last updated 30 November 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
+Last updated 6 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
 © 2026 AI Mini Lab. Released under the [MIT License](LICENSE). Other people's projects and papers that are reproduced here keep their own licences and are credited in each entry.
