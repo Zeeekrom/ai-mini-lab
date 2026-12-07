@@ -1,0 +1,392 @@
+{
+  "environment": {
+    "python": "3.12.9",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "tiktoken": "0.14.0",
+    "vocab_size_custom": 768,
+    "train_bytes": {
+      "train_en": 5592,
+      "train_zh": 5552,
+      "train_bilingual": 11145
+    }
+  },
+  "stdlib_re_probe": {
+    "status": "failed_as_expected",
+    "error": "error: bad escape \\p at position 28"
+  },
+  "train_timings_ms": {
+    "basic_bilingual_768": 624.7,
+    "regex_en_only_768": 310.9,
+    "regex_zh_only_768": 279.6,
+    "regex_bilingual_768": 707.5
+  },
+  "eval_results": {
+    "eval_en": {
+      "basic_bilingual_768": {
+        "bytes": 1503,
+        "chars": 1503,
+        "tokens": 805,
+        "bytes_per_token": 1.867,
+        "tokens_per_char": 0.536,
+        "encode_ms": 25.189,
+        "throughput_kb_s": 58.3
+      },
+      "regex_en_only_768": {
+        "bytes": 1503,
+        "chars": 1503,
+        "tokens": 736,
+        "bytes_per_token": 2.042,
+        "tokens_per_char": 0.49,
+        "encode_ms": 2.332,
+        "throughput_kb_s": 629.4
+      },
+      "regex_zh_only_768": {
+        "bytes": 1503,
+        "chars": 1503,
+        "tokens": 1347,
+        "bytes_per_token": 1.116,
+        "tokens_per_char": 0.896,
+        "encode_ms": 1.024,
+        "throughput_kb_s": 1433.9
+      },
+      "regex_bilingual_768": {
+        "bytes": 1503,
+        "chars": 1503,
+        "tokens": 802,
+        "bytes_per_token": 1.874,
+        "tokens_per_char": 0.534,
+        "encode_ms": 2.281,
+        "throughput_kb_s": 643.4
+      },
+      "tiktoken_cl100k": {
+        "bytes": 1503,
+        "chars": 1503,
+        "tokens": 313,
+        "bytes_per_token": 4.802,
+        "tokens_per_char": 0.208,
+        "encode_ms": 0.062,
+        "throughput_kb_s": 23823.6
+      },
+      "tiktoken_o200k": {
+        "bytes": 1503,
+        "chars": 1503,
+        "tokens": 313,
+        "bytes_per_token": 4.802,
+        "tokens_per_char": 0.208,
+        "encode_ms": 0.038,
+        "throughput_kb_s": 38163.6
+      }
+    },
+    "eval_zh": {
+      "basic_bilingual_768": {
+        "bytes": 1575,
+        "chars": 603,
+        "tokens": 886,
+        "bytes_per_token": 1.778,
+        "tokens_per_char": 1.469,
+        "encode_ms": 29.816,
+        "throughput_kb_s": 51.6
+      },
+      "regex_en_only_768": {
+        "bytes": 1575,
+        "chars": 603,
+        "tokens": 1530,
+        "bytes_per_token": 1.029,
+        "tokens_per_char": 2.537,
+        "encode_ms": 0.566,
+        "throughput_kb_s": 2719.5
+      },
+      "regex_zh_only_768": {
+        "bytes": 1575,
+        "chars": 603,
+        "tokens": 820,
+        "bytes_per_token": 1.921,
+        "tokens_per_char": 1.36,
+        "encode_ms": 6.251,
+        "throughput_kb_s": 246.1
+      },
+      "regex_bilingual_768": {
+        "bytes": 1575,
+        "chars": 603,
+        "tokens": 883,
+        "bytes_per_token": 1.784,
+        "tokens_per_char": 1.464,
+        "encode_ms": 5.543,
+        "throughput_kb_s": 277.5
+      },
+      "tiktoken_cl100k": {
+        "bytes": 1575,
+        "chars": 603,
+        "tokens": 601,
+        "bytes_per_token": 2.621,
+        "tokens_per_char": 0.997,
+        "encode_ms": 0.067,
+        "throughput_kb_s": 22970.2
+      },
+      "tiktoken_o200k": {
+        "bytes": 1575,
+        "chars": 603,
+        "tokens": 424,
+        "bytes_per_token": 3.715,
+        "tokens_per_char": 0.703,
+        "encode_ms": 0.059,
+        "throughput_kb_s": 26073.7
+      }
+    },
+    "eval_bilingual": {
+      "basic_bilingual_768": {
+        "bytes": 1512,
+        "chars": 849,
+        "tokens": 973,
+        "bytes_per_token": 1.554,
+        "tokens_per_char": 1.146,
+        "encode_ms": 33.156,
+        "throughput_kb_s": 44.5
+      },
+      "regex_en_only_768": {
+        "bytes": 1512,
+        "chars": 849,
+        "tokens": 1401,
+        "bytes_per_token": 1.079,
+        "tokens_per_char": 1.65,
+        "encode_ms": 0.878,
+        "throughput_kb_s": 1682.4
+      },
+      "regex_zh_only_768": {
+        "bytes": 1512,
+        "chars": 849,
+        "tokens": 970,
+        "bytes_per_token": 1.559,
+        "tokens_per_char": 1.143,
+        "encode_ms": 3.689,
+        "throughput_kb_s": 400.3
+      },
+      "regex_bilingual_768": {
+        "bytes": 1512,
+        "chars": 849,
+        "tokens": 952,
+        "bytes_per_token": 1.588,
+        "tokens_per_char": 1.121,
+        "encode_ms": 3.537,
+        "throughput_kb_s": 417.4
+      },
+      "tiktoken_cl100k": {
+        "bytes": 1512,
+        "chars": 849,
+        "tokens": 574,
+        "bytes_per_token": 2.634,
+        "tokens_per_char": 0.676,
+        "encode_ms": 0.083,
+        "throughput_kb_s": 17843.7
+      },
+      "tiktoken_o200k": {
+        "bytes": 1512,
+        "chars": 849,
+        "tokens": 454,
+        "bytes_per_token": 3.33,
+        "tokens_per_char": 0.535,
+        "encode_ms": 0.059,
+        "throughput_kb_s": 25231.8
+      }
+    },
+    "eval_code_json": {
+      "basic_bilingual_768": {
+        "bytes": 1144,
+        "chars": 1144,
+        "tokens": 801,
+        "bytes_per_token": 1.428,
+        "tokens_per_char": 0.7,
+        "encode_ms": 8.497,
+        "throughput_kb_s": 131.5
+      },
+      "regex_en_only_768": {
+        "bytes": 1144,
+        "chars": 1144,
+        "tokens": 836,
+        "bytes_per_token": 1.368,
+        "tokens_per_char": 0.731,
+        "encode_ms": 1.154,
+        "throughput_kb_s": 968.1
+      },
+      "regex_zh_only_768": {
+        "bytes": 1144,
+        "chars": 1144,
+        "tokens": 1032,
+        "bytes_per_token": 1.109,
+        "tokens_per_char": 0.902,
+        "encode_ms": 0.87,
+        "throughput_kb_s": 1283.8
+      },
+      "regex_bilingual_768": {
+        "bytes": 1144,
+        "chars": 1144,
+        "tokens": 833,
+        "bytes_per_token": 1.373,
+        "tokens_per_char": 0.728,
+        "encode_ms": 1.15,
+        "throughput_kb_s": 971.4
+      },
+      "tiktoken_cl100k": {
+        "bytes": 1144,
+        "chars": 1144,
+        "tokens": 357,
+        "bytes_per_token": 3.204,
+        "tokens_per_char": 0.312,
+        "encode_ms": 0.074,
+        "throughput_kb_s": 15156.5
+      },
+      "tiktoken_o200k": {
+        "bytes": 1144,
+        "chars": 1144,
+        "tokens": 365,
+        "bytes_per_token": 3.134,
+        "tokens_per_char": 0.319,
+        "encode_ms": 0.044,
+        "throughput_kb_s": 25230.1
+      }
+    }
+  },
+  "zh_vs_en_token_ratio": {
+    "basic_bilingual_768": 1.101,
+    "regex_en_only_768": 2.079,
+    "regex_zh_only_768": 0.609,
+    "regex_bilingual_768": 1.101,
+    "tiktoken_cl100k": 1.92,
+    "tiktoken_o200k": 1.355
+  },
+  "basic_cross_boundary_pollution": {
+    "total_merges": 512,
+    "cross_boundary_merges": 155,
+    "cross_boundary_ratio": 0.303,
+    "examples": [
+      "'e '",
+      "'s '",
+      "' s'",
+      "' p'",
+      "'es '",
+      "'s, '",
+      "'y '",
+      "' token'",
+      "' c'",
+      "'s.'",
+      "'ing '",
+      "' U'"
+    ]
+  },
+  "punctuation_probe": {
+    "basic_bilingual_768": {
+      "tokens": 49,
+      "unique_token_ids": 17
+    },
+    "regex_en_only_768": {
+      "tokens": 46,
+      "unique_token_ids": 12
+    },
+    "regex_zh_only_768": {
+      "tokens": 88,
+      "unique_token_ids": 17
+    },
+    "regex_bilingual_768": {
+      "tokens": 46,
+      "unique_token_ids": 12
+    },
+    "tiktoken_cl100k": {
+      "tokens": 33,
+      "unique_token_ids": 9
+    },
+    "tiktoken_o200k": {
+      "tokens": 33,
+      "unique_token_ids": 9
+    }
+  },
+  "utf8_truncation_probe": [
+    {
+      "tokenizer": "regex_en_only_768",
+      "total_tokens": 63,
+      "possible_cut_points": 62,
+      "corrupted_cut_points": 39,
+      "corruption_rate": 0.629,
+      "samples": [
+        {
+          "cut_k": 1,
+          "tail": "'�'"
+        },
+        {
+          "cut_k": 2,
+          "tail": "'�'"
+        },
+        {
+          "cut_k": 4,
+          "tail": "'中�'"
+        },
+        {
+          "cut_k": 5,
+          "tail": "'中�'"
+        }
+      ]
+    },
+    {
+      "tokenizer": "regex_bilingual_768",
+      "total_tokens": 38,
+      "possible_cut_points": 37,
+      "corrupted_cut_points": 16,
+      "corruption_rate": 0.432,
+      "samples": [
+        {
+          "cut_k": 3,
+          "tail": "'中文评测�'"
+        },
+        {
+          "cut_k": 4,
+          "tail": "'中文评测�'"
+        },
+        {
+          "cut_k": 5,
+          "tail": "'中文评测�'"
+        },
+        {
+          "cut_k": 11,
+          "tail": "'文评测🚀UTF-8�'"
+        }
+      ]
+    },
+    {
+      "tokenizer": "tiktoken_cl100k",
+      "total_tokens": 27,
+      "possible_cut_points": 26,
+      "corrupted_cut_points": 5,
+      "corruption_rate": 0.192,
+      "samples": [
+        {
+          "cut_k": 4,
+          "tail": "'中文评�'"
+        },
+        {
+          "cut_k": 6,
+          "tail": "'中文评测�'"
+        },
+        {
+          "cut_k": 7,
+          "tail": "'中文评测�'"
+        },
+        {
+          "cut_k": 12,
+          "tail": "'文评测🚀UTF-8�'"
+        }
+      ]
+    },
+    {
+      "tokenizer": "tiktoken_o200k",
+      "total_tokens": 18,
+      "possible_cut_points": 17,
+      "corrupted_cut_points": 1,
+      "corruption_rate": 0.059,
+      "samples": [
+        {
+          "cut_k": 4,
+          "tail": "'中文评测�'"
+        }
+      ]
+    }
+  ]
+}

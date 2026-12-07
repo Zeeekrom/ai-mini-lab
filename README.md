@@ -24,12 +24,20 @@ Four focused research tracks have grown out of T1's incubation scope into their 
 - **T1.3 · AR Glasses AI Reverse** — mapping Bluetooth protocols on everyday AR glasses to DIY new features and custom tools ([showcase draft](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
 - **T1.4 · Local Model Deployment** — testing on an 8 GB VRAM laptop whether local LLMs genuinely help real work and daily life or are just hardware flexing ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
 
+## Entries
+
+| # | Entry | Upstream & License | Key Result | Downstream |
+|---|---|---|---|---|
+| 01 | [Bilingual Byte-Level BPE Reproduction & EN/ZH Token Cost Benchmark](entries/01-bpe-tokenization-en-zh/README.md) | [`karpathy/minbpe`](https://github.com/karpathy/minbpe) (`MIT`) vs [`openai/tiktoken`](https://github.com/openai/tiktoken) (`MIT`) | Clean-room `BasicByteBPE` vs `RegexByteBPE` (`7` tests passing); shows `30.3%` cross-boundary merge pollution without regex, `2.079x` ZH cost spike on EN-only BPE, `29.5%` ZH token savings in `o200k_base` vs `cl100k_base`, and `5.9%–62.9%` UTF-8 `U+FFFD` corruption on naive `ids[:k]` slicing | `P6`, `P3`, `P9` |
+
+Entry format template: [entries/TEMPLATE.md](entries/TEMPLATE.md).
+
 ## Status
 
-Candidate shortlist curated; the first standalone mini-reproduction entry is being prepared and will be added here with its runnable code, run conditions and result. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
+Entry 01 is complete with runnable code, unit tests, and measured benchmarks (`$0` CPU-only). Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
 If you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-Last updated 6 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
+Last updated 7 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
 © 2026 AI Mini Lab. Released under the [MIT License](LICENSE). Other people's projects and papers that are reproduced here keep their own licences and are credited in each entry.

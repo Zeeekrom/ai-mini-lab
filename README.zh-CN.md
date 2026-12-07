@@ -24,12 +24,20 @@
 - **T1.3 · AR 眼镜 AI 逆向**：折腾个人日常 AR 眼镜蓝牙协议，DIY 加新功能与自定义扩展（[展示草稿](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存笔记本上实测本地模型部署对实际生产生活到底有没有真帮助，还是只是硬件折腾（[展示草稿](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)）。
 
+## 实验条目
+
+| # | 条目 | 出处与许可 | 关键实测结论 | 受益项目 |
+|---|---|---|---|---|
+| 01 | [干净室复现 Byte-level BPE 与中英双语 Token 开销实测](entries/01-bpe-tokenization-en-zh/README.zh-CN.md) | [`karpathy/minbpe`](https://github.com/karpathy/minbpe)（`MIT`）对照 [`openai/tiktoken`](https://github.com/openai/tiktoken)（`MIT`） | 从零实现 `BasicByteBPE` 与 `RegexByteBPE`（7 项单测全过）；实证无正则合并导致 `30.3%` 跨边界污染、纯英文 BPE 跑中文开销暴涨 `2.079x`、`o200k_base` 比 `cl100k_base` 省 `29.5%` 中文 token，以及 `ids[:k]` 暴力切片带来 `5.9%–62.9%` 的 UTF-8 `U+FFFD` 乱码率 | `P6`、`P3`、`P9` |
+
+条目固定模板：[entries/TEMPLATE.zh-CN.md](entries/TEMPLATE.zh-CN.md)。
+
 ## 状态
 
-已完成首批候选筛选；第一个独立迷你复现条目正在准备中，跑完后会把可运行代码、运行条件和结果一起放进来。属于 T 系列：[T0 · 技术实验室](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
+第 1 个条目已完成，包含可运行代码、单元测试与实测对比数据（`$0` 纯 CPU 复现）。属于 T 系列：[T0 · 技术实验室](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
 
 你要是碰到过同样的问题，我很想听听你当时卡在哪：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
 
-最后更新于 2026 年 12 月 6 日。这是个人的独立研究，和文中提到的厂商没有关系，也没有得到它们的认可。
+最后更新于 2026 年 12 月 7 日。这是个人的独立研究，和文中提到的厂商没有关系，也没有得到它们的认可。
 
 © 2026 AI Mini Lab，以 [MIT 许可](LICENSE)发布。这里复现的别人的项目和论文保留各自的许可，每个条目里注明出处。
