@@ -4,6 +4,10 @@
 
 **Rebuild good things at a small size**
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster of the lab"></a>
+
+**One-page poster**
+
 ## The idea
 
 New papers, repositories and techniques appear every week. Saving them is easy; understanding one takes doing it. Each time I pick one, shrink it to a few days' work and reproduce the part that matters:
