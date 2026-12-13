@@ -15,14 +15,15 @@
 
 **目的**：花小代价判断一样东西是真有用还是只是好看，把真有用的零件交给其他项目。每次留一个能跑的例子和一页记录，失败的也写。
 
-## 已孵化出的四个专项
+## 已孵化出的五个专项
 
-从 T1 的日常孵化范围里，目前已衍生出四个独立专题实验室：
+从 T1 的日常孵化范围里，目前已衍生出五个独立专题实验室：
 
 - **T1.1 · AI 代码安全指纹与脆弱性 Lab**：防止 AI 编程智能体生成趋同代码风格与架构导致批量利用，并整合反人物画像（`AntiProfiling`）与沙盒安全核验（[展示草稿](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)）。
 - **T1.2 · P-Teardown（跨语言系统反拆）**：不靠死背语法，基于多门编程语言特性、运行时边界与 AI 惯性坑的跨语言积木式系统反拆（[展示草稿](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)）。
 - **T1.3 · AR 眼镜 AI 逆向**：折腾个人日常 AR 眼镜蓝牙协议，DIY 加新功能与自定义扩展（[展示草稿](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存笔记本上实测本地模型部署对实际生产生活到底有没有真帮助，还是只是硬件折腾（[展示草稿](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)）。
+- **T1.5 · AI Infrastructure Research**：研究智能体底下那一层（算力和推理、记忆和数据、工具和行动、编排和运行、观测和评测）；已立项，还没开工，暂无展示页。
 
 ## 实验条目
 

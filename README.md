@@ -17,12 +17,13 @@ New papers, repositories and techniques appear every week. Saving them is easy; 
 
 ## Incubated tracks
 
-Four focused research tracks have grown out of T1's incubation scope into their own labs:
+Five focused research tracks have grown out of T1's incubation scope into their own labs:
 
 - **T1.1 · AI Code Security Lab** — preventing homogeneous AI code styles and project architectures from enabling batch exploits, paired with Anti-Profiling and sandbox checks ([showcase draft](https://github.com/Zeeekrom/ai-code-security-showcase)).
 - **T1.2 · P-Teardown** — cross-language system teardown across Python, TypeScript, C# and C++ building blocks, language properties and failure paths ([showcase draft](https://github.com/Zeeekrom/p-teardown-showcase)).
 - **T1.3 · AR Glasses AI Reverse** — mapping Bluetooth protocols on everyday AR glasses to DIY new features and custom tools ([showcase draft](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
 - **T1.4 · Local Model Deployment** — testing on an 8 GB VRAM laptop whether local LLMs genuinely help real work and daily life or are just hardware flexing ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
+- **T1.5 · AI Infrastructure Research** — studying the layer underneath agents (compute and inference, memory and data, tools and actions, orchestration and runtime, observability and evaluation); launched, not started yet, no showcase page yet.
 
 ## Entries
 
