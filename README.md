@@ -8,6 +8,8 @@
 
 **One-page poster**
 
+> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t1/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## The idea
 
 New papers, repositories and techniques appear every week. Saving them is easy; understanding one takes doing it. Each time I pick one, shrink it to a few days' work and reproduce the part that matters:
