@@ -29,7 +29,7 @@ Five focused research tracks have grown out of T1's incubation scope into their 
 - **T1.2 · P-Teardown** — cross-language system teardown ([showcase draft](https://github.com/Zeeekrom/p-teardown-showcase)).
 - **T1.3 · AR Glasses AI Reverse** — mapping Bluetooth protocols on everyday AR glasses to DIY new features and custom tools ([showcase draft](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
 - **T1.4 · Local Model Deployment** — testing on an 8 GB VRAM laptop whether local LLMs genuinely help real work and daily life or are just hardware flexing ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
-- **T1.5 · AI Infrastructure Research** — studying the layer underneath agents; launched, not started yet, no showcase page yet.
+- **T1.5 · AI Infrastructure Research** — studying the layer underneath agents; launched, not started yet; showcase: [ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase).
 
 ## Entries
 

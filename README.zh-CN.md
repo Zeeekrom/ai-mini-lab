@@ -29,7 +29,7 @@
 - **T1.2 · P-Teardown（跨语言系统反拆）**：跨语言积木式系统反拆（[展示草稿](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)）。
 - **T1.3 · AR 眼镜 AI 逆向**：折腾个人日常 AR 眼镜蓝牙协议，DIY 加新功能与自定义扩展（[展示草稿](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存笔记本上实测本地模型部署对实际生产生活到底有没有真帮助，还是只是硬件折腾（[展示草稿](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)）。
-- **T1.5 · AI Infrastructure Research**：研究智能体底下那一层；已立项，还没开工，暂无展示页。
+- **T1.5 · AI Infrastructure Research**：研究智能体底下那一层；已立项，还没开工；展示页：[ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase/blob/main/README.zh-CN.md)。
 
 ## 实验条目
 
