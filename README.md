@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Rebuild good things at a small size**
+**Rebuild good things at a small size**. **Research**: one finished entry, run once on a laptop; the numbers show a direction, not a benchmark.
+
+| | |
+|---|---|
+| **Problem** | New AI papers, repositories and techniques appear every week. Bookmarking one is easy; knowing whether it is really useful, or only looks good, takes building it once. |
+| **What I built** | An open-source (MIT) lab where each entry takes one new thing, shrinks it to a few days' work and rebuilds the key part from scratch, keeping the original's licence notices. Entry 01 is a small byte-level tokenizer (the step that cuts text into tokens before a language model reads it), rebuilt after the open-source minbpe and compared with OpenAI's tiktoken on English and Chinese text. Five larger experiments have since been split out as sub-projects. |
+| **Key choice** | Rebuild it myself rather than only run it, because building shows where it breaks, and compare it with a production-grade tool rather than only with my own version. Code with no licence, or a non-commercial one, is never copied: only linked. |
+| **Results** | One entry finished, at a cost of $0 (7 unit tests pass; one run on a laptop CPU). In it, 30.3% of the 512 merges learned without splitting text into words first glue a letter to a space or punctuation, and tiktoken's newer vocabulary needs 29.5% fewer tokens than its older one for the same Chinese text (601 → 424). The test texts are small (1.1 to 1.6 KB each), so the numbers show a direction only. |
+| **My part, AI's part** | AI coding agents wrote the code (Antigravity for entry 01, Claude Code for the later README work). I set the spec and the rules, decided how each result is checked, and accepted or rejected every change. Here, the checks are unit tests, a head-to-head run against tiktoken, and five failure points I went looking for on purpose. |
+| **What went wrong, and limits** | Python's built-in pattern-matching module could not even compile GPT-4's word-splitting pattern; the run exposed it, and a different library was needed. Limits: one entry so far, one run per measurement on a laptop CPU, and my pure-Python version is about 60 times slower than tiktoken. |
+| **Tools** | Python · pytest · tiktoken · regex · Antigravity |
 
 <a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster of the lab"></a>
 
