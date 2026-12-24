@@ -40,7 +40,7 @@ Five focused research tracks have grown out of T1's incubation scope into their 
 
 - **T1.1 · AI Code Security Lab** — preventing homogeneous AI code styles and project architectures from enabling batch exploits ([showcase draft](https://github.com/Zeeekrom/ai-code-security-showcase)).
 - **T1.2 · P-Teardown** — cross-language system teardown ([showcase draft](https://github.com/Zeeekrom/p-teardown-showcase)).
-- **T1.3 · AR Glasses AI Reverse** — mapping Bluetooth protocols on everyday AR glasses to DIY new features and custom tools ([showcase draft](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
+- **T1.3 · AR Glasses AI Reverse** — a phone app of my own for my everyday AR glasses: captions and translation during a conversation, and an AI answer I can say on the spot ([prototype showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
 - **T1.4 · Local Model Deployment** — testing on an 8 GB VRAM laptop whether local LLMs genuinely help real work and daily life or are just hardware flexing ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
 - **T1.5 · AI Infrastructure Research** — studying the layer underneath agents; launched, not started yet; showcase: [ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase).
 
@@ -58,6 +58,6 @@ Entry 01 is complete with runnable code, unit tests, and measured benchmarks (`$
 
 If you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-Last updated 13 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
+Last updated 24 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
 © 2026 AI Mini Lab. Released under the [MIT License](LICENSE). Other people's projects and papers that are reproduced here keep their own licences and are credited in each entry.
