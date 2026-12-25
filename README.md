@@ -40,7 +40,7 @@ Five focused research tracks have grown out of T1's incubation scope into their 
 
 - **T1.1 · AI Code Security Lab** — preventing homogeneous AI code styles and project architectures from enabling batch exploits ([showcase draft](https://github.com/Zeeekrom/ai-code-security-showcase)).
 - **T1.2 · P-Teardown** — cross-language system teardown ([showcase draft](https://github.com/Zeeekrom/p-teardown-showcase)).
-- **T1.3 · AR Glasses AI Reverse** — a phone app of my own for my everyday AR glasses: captions and translation during a conversation, and an AI answer I can say on the spot ([prototype showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
+- **T1.3 · Hardware AI Reverse** — one phone app of my own for several devices I use every day: captions, translation and AI answers on AR glasses, translation and AI answers in earphones, and a smart band in progress ([prototype showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
 - **T1.4 · Local Model Deployment** — testing on an 8 GB VRAM laptop whether local LLMs genuinely help real work and daily life or are just hardware flexing ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
 - **T1.5 · AI Infrastructure Research** — studying the layer underneath agents; launched, not started yet; showcase: [ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase).
 

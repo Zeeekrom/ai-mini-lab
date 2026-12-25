@@ -40,7 +40,7 @@
 
 - **T1.1 · AI 代码安全指纹与脆弱性 Lab**：防止 AI 编程智能体生成趋同代码风格与架构导致批量利用（[展示草稿](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)）。
 - **T1.2 · P-Teardown（跨语言系统反拆）**：跨语言积木式系统反拆（[展示草稿](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)）。
-- **T1.3 · AR 眼镜 AI 逆向**：给自己每天戴的 AR 眼镜写一个手机 App，对话时出字幕和译文，AI 当场给一句能照着说的回答（[原型展示](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)）。
+- **T1.3 · 硬件 AI 逆向**：自己写一个手机 App，管好几样每天用的设备：AR 眼镜上出字幕、译文和 AI 的回答，耳机里听翻译、问 AI，智能手环在做（[原型展示](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存笔记本上实测本地模型部署对实际生产生活到底有没有真帮助，还是只是硬件折腾（[展示草稿](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)）。
 - **T1.5 · AI Infrastructure Research**：研究智能体底下那一层；已立项，还没开工；展示页：[ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase/blob/main/README.zh-CN.md)。
 
