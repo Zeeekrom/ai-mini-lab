@@ -14,6 +14,10 @@
 | **What went wrong, and limits** | Python's built-in pattern-matching module could not even compile GPT-4's word-splitting pattern; the run exposed it, and a different library was needed. Limits: one entry so far, one run per measurement on a laptop CPU, and my pure-Python version is about 60 times slower than tiktoken. |
 | **Tools** | Python · pytest · tiktoken · regex · Antigravity |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >

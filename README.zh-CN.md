@@ -14,6 +14,10 @@
 | **出过的问题和局限** | Python 自带的正则模块连 GPT-4 的切词规则都编译不了；跑一遍就暴露了，得换一个库。局限：目前只有一个条目，每项只在笔记本 CPU 上跑一次，我写的纯 Python 版本比 tiktoken 慢约 60 倍。 |
 | **用了什么** | Python · pytest · tiktoken · regex · Antigravity |
 
+<a href="images/poster.zh.jpg"><img src="images/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](images/poster.en.jpg)
+
 > [!IMPORTANT]
 > **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
 >
