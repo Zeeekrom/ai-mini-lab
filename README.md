@@ -14,10 +14,6 @@
 | **What went wrong, and limits** | Python's built-in pattern-matching module could not even compile GPT-4's word-splitting pattern; the run exposed it, and a different library was needed. Limits: one entry so far, one run per measurement on a laptop CPU, and my pure-Python version is about 60 times slower than tiktoken. |
 | **Tools** | Python · pytest · tiktoken · regex · Antigravity |
 
-<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster of the lab"></a>
-
-**One-page poster**
-
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >
@@ -40,7 +36,7 @@ Five focused research tracks have grown out of T1's incubation scope into their 
 
 - **T1.1 · AI Code Security Lab** — preventing homogeneous AI code styles and project architectures from enabling batch exploits ([showcase draft](https://github.com/Zeeekrom/ai-code-security-showcase)).
 - **T1.2 · P-Teardown** — cross-language system teardown ([showcase draft](https://github.com/Zeeekrom/p-teardown-showcase)).
-- **T1.3 · Hardware AI Reverse** — one phone app of my own for several devices I use every day: captions, translation and AI answers on AR glasses, translation and AI answers in earphones, and a smart band in progress ([prototype showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
+- **T1.3 · Hardware AI Reverse** — one phone app of my own for several devices I use every day: captions, translation and hints on AR glasses, translation and the AI in earphones, records and reminders on a smart band ([prototype showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase)).
 - **T1.4 · Local Model Deployment** — testing on an 8 GB VRAM laptop whether local LLMs genuinely help real work and daily life or are just hardware flexing ([showcase draft](https://github.com/Zeeekrom/local-model-deployment-showcase)).
 - **T1.5 · AI Infrastructure Research** — studying the layer underneath agents; launched, not started yet; showcase: [ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase).
 
@@ -58,6 +54,6 @@ Entry 01 is complete with runnable code, unit tests, and measured benchmarks (`$
 
 If you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-Last updated 24 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
+Last updated 31 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
 © 2026 AI Mini Lab. Released under the [MIT License](LICENSE). Other people's projects and papers that are reproduced here keep their own licences and are credited in each entry.

@@ -14,10 +14,6 @@
 | **出过的问题和局限** | Python 自带的正则模块连 GPT-4 的切词规则都编译不了；跑一遍就暴露了，得换一个库。局限：目前只有一个条目，每项只在笔记本 CPU 上跑一次，我写的纯 Python 版本比 tiktoken 慢约 60 倍。 |
 | **用了什么** | Python · pytest · tiktoken · regex · Antigravity |
 
-<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="一页海报（英文）"></a>
-
-**一页海报（英文）**
-
 > [!IMPORTANT]
 > **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
 >
@@ -40,7 +36,7 @@
 
 - **T1.1 · AI 代码安全指纹与脆弱性 Lab**：防止 AI 编程智能体生成趋同代码风格与架构导致批量利用（[展示草稿](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)）。
 - **T1.2 · P-Teardown（跨语言系统反拆）**：跨语言积木式系统反拆（[展示草稿](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)）。
-- **T1.3 · 硬件 AI 逆向**：自己写一个手机 App，管好几样每天用的设备：AR 眼镜上出字幕、译文和 AI 的回答，耳机里听翻译、问 AI，智能手环在做（[原型展示](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)）。
+- **T1.3 · 硬件 AI 逆向**：自己写一个手机 App，管好几样每天用的设备：AR 眼镜上出字幕、译文和提示，耳机里听翻译、问 AI，智能手环上看记录、收提醒（[原型展示](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存笔记本上实测本地模型部署对实际生产生活到底有没有真帮助，还是只是硬件折腾（[展示草稿](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)）。
 - **T1.5 · AI Infrastructure Research**：研究智能体底下那一层；已立项，还没开工；展示页：[ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase/blob/main/README.zh-CN.md)。
 
@@ -58,6 +54,6 @@
 
 你要是碰到过同样的问题，我很想听听你当时卡在哪：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
 
-最后更新于 2026 年 12 月 24 日。这是个人的独立研究，和文中提到的厂商没有关系，也没有得到它们的认可。
+最后更新于 2026 年 12 月 31 日。这是个人的独立研究，和文中提到的厂商没有关系，也没有得到它们的认可。
 
 © 2026 AI Mini Lab，以 [MIT 许可](LICENSE)发布。这里复现的别人的项目和论文保留各自的许可，每个条目里注明出处。
