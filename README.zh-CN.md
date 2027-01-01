@@ -5,7 +5,7 @@
 **把好东西缩小了做一遍**。**研究**：一个做完的条目，在笔记本上各跑一次；数字只说明方向，不是正式基准测试。
 
 <p align="center">
-  <a href="https://zeeekrom.github.io/ai-mini-lab/film/"><img src="film/preview.jpg" width="720" alt="短片封面：好东西缩小了做一遍，挑一个、缩小、重写、对比"></a><br>
+  <a href="https://zeeekrom.github.io/ai-mini-lab/film/"><img src="film/preview.jpg" width="720" alt="短片封面：好东西，缩小了做一遍"></a><br>
   <b><a href="https://zeeekrom.github.io/ai-mini-lab/film/">▶ 看短片</a></b> · 0:47 · 英文旁白，有字幕
 </p>
 

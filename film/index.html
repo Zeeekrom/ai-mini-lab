@@ -8,7 +8,7 @@
 <meta property="og:type" content="video.other">
 <meta property="og:title" content="AI Mini Lab · 47-second film">
 <meta property="og:description" content="A 47-second narrated film about AI Mini Lab: pick one new thing, rebuild the part that matters, and compare it with a tool already in real use.">
-<meta property="og:image" content="https://zeeekrom.github.io/ai-mini-lab/film/preview.jpg">
+<meta property="og:image" content="https://zeeekrom.github.io/ai-mini-lab/film/preview.jpg?v=2">
 <meta property="og:video" content="https://zeeekrom.github.io/ai-mini-lab/film/ai-mini-lab.mp4?v=1">
 <meta property="og:video:type" content="video/mp4">
 <meta property="og:video:width" content="1920">
@@ -18,7 +18,8 @@
   body { display: flex; flex-direction: column; }
   .film { position: relative; flex: 1; min-height: 0; }
   video { width: 100%; height: 100%; object-fit: contain; background: #f1f4e2; display: block; }
-  .play { position: absolute; left: 50%; top: 50%; width: clamp(76px, 11vw, 150px); aspect-ratio: 1; transform: translate(-50%, -50%); padding: 0; cursor: pointer;
+  .film { container-type: size; }
+  .play { --w: min(100cqw, 177.78cqh); position: absolute; left: calc(50% + var(--w) * .3625); top: calc(50% + var(--w) * .1328); width: max(52px, var(--w) * .125); aspect-ratio: 1; transform: translate(-50%, -50%); padding: 0; cursor: pointer;
     border: 4px solid #fff; border-radius: 50%; background: rgba(12, 14, 18, .55); backdrop-filter: blur(8px); box-shadow: 0 8px 40px rgba(0, 0, 0, .35); }
   .play:hover { background: rgba(12, 14, 18, .75); } .play[hidden] { display: none; }
   .play svg { display: block; width: 46%; margin: auto; transform: translateX(8%); fill: #fff; }
@@ -31,12 +32,12 @@
 </head>
 <body>
 <div class="film">
-<video src="ai-mini-lab.mp4?v=1" poster="poster.jpg" controls playsinline preload="metadata" aria-label="A 47-second narrated film about AI Mini Lab: pick one new thing, rebuild the part that matters, and compare it with a tool already in real use."></video>
+<video src="ai-mini-lab.mp4?v=1" poster="poster.jpg?v=2" controls playsinline preload="metadata" aria-label="A 47-second narrated film about AI Mini Lab: pick one new thing, rebuild the part that matters, and compare it with a tool already in real use."></video>
 <button class="play" type="button" aria-label="Play the film" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 1.5v21L23 12z"/></svg></button>
 <script>
   const film = document.querySelector("video"), play = document.querySelector(".play");
   play.hidden = false; play.onclick = () => film.play();
-  film.addEventListener("play", () => { play.hidden = true; }); film.addEventListener("ended", () => { play.hidden = false; });
+  film.addEventListener("play", () => { play.hidden = true; });
 </script>
 </div>
 <footer>

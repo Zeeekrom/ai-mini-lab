@@ -5,7 +5,7 @@
 **Rebuild good things at a small size**. **Research**: one finished entry, run once on a laptop; the numbers show a direction, not a benchmark.
 
 <p align="center">
-  <a href="https://zeeekrom.github.io/ai-mini-lab/film/"><img src="film/preview.jpg" width="720" alt="Film cover: good things, rebuilt small. Pick one, shrink it, rebuild it, compare it"></a><br>
+  <a href="https://zeeekrom.github.io/ai-mini-lab/film/"><img src="film/preview.jpg" width="720" alt="Film cover: good things, rebuilt small"></a><br>
   <b><a href="https://zeeekrom.github.io/ai-mini-lab/film/">▶ Watch the film</a></b> · 0:47 · narrated, with captions
 </p>
 
