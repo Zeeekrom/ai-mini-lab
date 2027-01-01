@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Mini Lab · 47-second film</title>
+<meta name="description" content="A 47-second narrated film about AI Mini Lab: pick one new thing, rebuild the part that matters, and compare it with a tool already in real use.">
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="AI Mini Lab · 47-second film">
+<meta property="og:description" content="A 47-second narrated film about AI Mini Lab: pick one new thing, rebuild the part that matters, and compare it with a tool already in real use.">
+<meta property="og:image" content="https://zeeekrom.github.io/ai-mini-lab/film/preview.jpg">
+<meta property="og:video" content="https://zeeekrom.github.io/ai-mini-lab/film/ai-mini-lab.mp4?v=1">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1920">
+<meta property="og:video:height" content="1080">
+<style>
+  html, body { margin: 0; height: 100%; background: #f1f4e2; }
+  body { display: flex; flex-direction: column; }
+  .film { position: relative; flex: 1; min-height: 0; }
+  video { width: 100%; height: 100%; object-fit: contain; background: #f1f4e2; display: block; }
+  .play { position: absolute; left: 50%; top: 50%; width: clamp(76px, 11vw, 150px); aspect-ratio: 1; transform: translate(-50%, -50%); padding: 0; cursor: pointer;
+    border: 4px solid #fff; border-radius: 50%; background: rgba(12, 14, 18, .55); backdrop-filter: blur(8px); box-shadow: 0 8px 40px rgba(0, 0, 0, .35); }
+  .play:hover { background: rgba(12, 14, 18, .75); } .play[hidden] { display: none; }
+  .play svg { display: block; width: 46%; margin: auto; transform: translateX(8%); fill: #fff; }
+  footer { flex: none; padding: 10px 16px 12px; background: #101215; border-top: 1px solid #2a2e35;
+    color: #c3c8cf; font: 13px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
+  footer p { margin: 2px 0; }
+  footer a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+  footer .small { font-size: 12px; color: #a0a6ae; }
+</style>
+</head>
+<body>
+<div class="film">
+<video src="ai-mini-lab.mp4?v=1" poster="poster.jpg" controls playsinline preload="metadata" aria-label="A 47-second narrated film about AI Mini Lab: pick one new thing, rebuild the part that matters, and compare it with a tool already in real use."></video>
+<button class="play" type="button" aria-label="Play the film" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 1.5v21L23 12z"/></svg></button>
+<script>
+  const film = document.querySelector("video"), play = document.querySelector(".play");
+  play.hidden = false; play.onclick = () => film.play();
+  film.addEventListener("play", () => { play.hidden = true; }); film.addEventListener("ended", () => { play.hidden = false; });
+</script>
+</div>
+<footer>
+  <p>© 2026–2027 AI Mini Lab. All rights reserved. · <a href="https://github.com/Zeeekrom/ai-mini-lab/blob/main/film/LICENSE">Licence</a> · <a href="https://github.com/Zeeekrom/ai-mini-lab">About the project</a></p>
+  <p class="small"><a href="THIRD-PARTY-NOTICES.txt">Voice, music and font notices</a> · This page adds no analytics or cookies; GitHub Pages logs visitor IP addresses for security.</p>
+</footer>
+</body>
+</html>

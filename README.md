@@ -4,6 +4,11 @@
 
 **Rebuild good things at a small size**. **Research**: one finished entry, run once on a laptop; the numbers show a direction, not a benchmark.
 
+<p align="center">
+  <a href="https://zeeekrom.github.io/ai-mini-lab/film/"><img src="film/preview.jpg" width="720" alt="Film cover: good things, rebuilt small. Pick one, shrink it, rebuild it, compare it"></a><br>
+  <b><a href="https://zeeekrom.github.io/ai-mini-lab/film/">▶ Watch the film</a></b> · 0:47 · narrated, with captions
+</p>
+
 | | |
 |---|---|
 | **Problem** | New AI papers, repositories and techniques appear every week. Bookmarking one is easy; knowing whether it is really useful, or only looks good, takes building it once. |
@@ -60,4 +65,4 @@ If you have run into the same problem, I would like to hear where you got stuck:
 
 Last updated 31 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
-© 2026 AI Mini Lab. Released under the [MIT License](LICENSE). Other people's projects and papers that are reproduced here keep their own licences and are credited in each entry.
+© 2026 AI Mini Lab. Released under the [MIT License](LICENSE), except the film in [`film/`](film/LICENSE), which is all rights reserved. Other people's projects and papers that are reproduced here keep their own licences and are credited in each entry.
